@@ -11,6 +11,8 @@
 [![Available for hire](https://img.shields.io/badge/Available_for_hire-22C55E?style=for-the-badge)](https://www.linkedin.com/in/polta/)
 [![Let's talk](https://img.shields.io/badge/Let's_talk-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:apoltavtseef@gmail.com?subject=Project%20inquiry)
 
+[About](#about-me) · [Stack](#tech-stack) · [Experience](#experience) · [Education](#education) · [Contact](#contact)
+
 </div>
 
 <br/>
@@ -21,6 +23,13 @@
 
 ## About me
 
+I take a mobile product from the first screen to the stores, with its API and its infrastructure.
+
+- **Mobile apps, end to end.** iOS and Android from one Flutter codebase, two apps live on the stores, NestJS on PostgreSQL behind, Docker and Ansible underneath.
+- **Video and real time.** In-app capture and editing with a video compression and streaming pipeline (Thot), screens driven over WebSocket and WebRTC (TV Media Show), real-time chat and messaging (2gather, Genie).
+- **Rescues.** Sinao, a Flutter invoicing app poorly delivered by someone else: architecture overhaul, critical bug fixes, then both stores. 2gather, a social events platform rebuilt from scratch after an agency's failed attempt, with a load test validated by an external audit at 25,000 active users.
+- **Demanding environments.** Paris Police Prefecture, Banque de France, sensitive data and GDPR.
+
 ```yaml
 name: Amaury Poltavtseef
 role: Flutter and Full-Stack Developer, freelance since Oct. 2023 (AppFlavors)
@@ -30,10 +39,6 @@ education: Epitech Paris, Expert in Information Technology (Master's level), 201
 languages: French (native), English (fluent)
 availability: now
 ```
-
-iOS and Android apps delivered end to end, two of them live on the stores, with their API and their infrastructure: Flutter on the client, NestJS on PostgreSQL behind, Docker and Ansible underneath. Used to demanding environments: Paris Police Prefecture, Banque de France, sensitive data and GDPR.
-
-Two of those apps were rescues. Sinao was a Flutter invoicing app poorly delivered by someone else: architecture overhaul, critical bug fixes, then both stores. 2gather was a social events platform rebuilt from scratch after an agency's failed attempt: Flutter app, NestJS API, Docker and Ansible infrastructure, and a load test validated by an external audit at 25,000 active users.
 
 - Currently building: Klarvon, a strategic intelligence SaaS in Next.js with Claude agents and Stripe subscriptions
 - Daily tooling: Claude agents in the development workflow
@@ -57,6 +62,8 @@ Two of those apps were rescues. Sinao was a Flutter invoicing app poorly deliver
 <a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue&theme=dark" alt="Vue.js" /></a>
 <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></a>
 <a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" /></a>
+
+Video capture and editing, compression and streaming, WebRTC, WebSocket, real-time chat, push notifications, deep linking
 
 **Back-end and data**
 
@@ -281,6 +288,8 @@ Promo GDP: national platform assigning police cadets, mass imports, role-based a
 <img src="./assets/gradient-line.svg" width="100%" alt="">
 
 <br/>
+
+## Contact
 
 <div align="center">
 
