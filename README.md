@@ -35,7 +35,7 @@ Flutter and full-stack developer. I take a mobile product from the first screen 
 ```yaml
 name: Amaury Poltavtseef
 role: Flutter and Full-Stack Developer
-currently: Genuine
+currently: Genuine, since 2026
 freelance: since Oct. 2023 (AppFlavors), small missions and small projects only
 experience: 5 years of software in production, 4 of Flutter
 location: Paris, France (CET)
@@ -56,7 +56,7 @@ languages: French (native), English (fluent)
 
 ### Now: Genuine
 
-**Live commerce on TikTok Shop, studios in Paris and Cologne.**
+**Live commerce on TikTok Shop, studios in Paris and Cologne. Since 2026**
 
 In-house tools for the live studios: the prompter the hosts read on air and its control room in the browser, linked to OBS, the Stream Deck and TikTok.
 
@@ -70,7 +70,7 @@ In-house tools for the live studios: the prompter the hosts read on air and its 
 
 <h3>2gather</h3>
 
-**Social events platform, Nyxus OÜ, Tallinn, remote. Since Dec. 2025**
+**Social events platform, Nyxus OÜ, Tallinn, remote. Dec. 2025 to Oct. 2026**
 
 <p>
   <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/></a>
