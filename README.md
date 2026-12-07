@@ -60,9 +60,9 @@ languages: French (native), English (fluent)
 
 In-house tools for the live studios: the prompter the hosts read on air and its control room in the browser, linked to OBS, the Stream Deck and TikTok.
 
-### Before
+### Client work
 
-> Client work: the source stays private under NDA. Here is what I built, in the order of my CV.
+> The source stays private under NDA. Here is what I built, in the order of my CV.
 
 <table>
 <tr>
