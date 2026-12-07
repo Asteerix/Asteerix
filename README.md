@@ -6,12 +6,12 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=520&height=45&lines=Flutter+and+Full-Stack+Developer;Dart+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+Next.js;Freelance%2C+Paris%2C+remote%2C+available+now)](https://www.linkedin.com/in/polta/)
+[![Mobile apps end to end, Dart, TypeScript, NestJS, Next.js, currently at Genuine](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=520&height=45&lines=Mobile+apps%2C+end+to+end;Dart+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+Next.js;Currently+at+Genuine%2C+Paris)](https://www.linkedin.com/in/polta/)
 
-[![Available for hire](https://img.shields.io/badge/Available_for_hire-22C55E?style=for-the-badge)](https://www.linkedin.com/in/polta/)
-[![Let's talk](https://img.shields.io/badge/Let's_talk-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:apoltavtseef@gmail.com?subject=Project%20inquiry)
+[![Currently at Genuine](https://img.shields.io/badge/Currently_at-Genuine-6C63FF?style=for-the-badge)](#about-me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/polta/)
 
-[About](#about-me) · [Stack](#tech-stack) · [Experience](#experience) · [Education](#education) · [Contact](#contact)
+[About](#about-me) · [Experience](#experience) · [Stack](#tech-stack) · [Education](#education) · [Contact](#contact)
 
 </div>
 
@@ -23,7 +23,9 @@
 
 ## About me
 
-I take a mobile product from the first screen to the stores, with its API and its infrastructure.
+Flutter and full-stack developer. I take a mobile product from the first screen to the stores, with its API and its infrastructure.
+
+**Now:** working at Genuine. Open to small freelance missions and small projects only.
 
 - **Mobile apps, end to end.** iOS and Android from one Flutter codebase, two apps live on the stores, NestJS on PostgreSQL behind, Docker and Ansible underneath.
 - **Video and real time.** In-app capture and editing with a video compression and streaming pipeline (Thot), screens driven over WebSocket and WebRTC (TV Media Show), real-time chat and messaging (2gather, Genie).
@@ -32,15 +34,16 @@ I take a mobile product from the first screen to the stores, with its API and it
 
 ```yaml
 name: Amaury Poltavtseef
-role: Flutter and Full-Stack Developer, freelance since Oct. 2023 (AppFlavors)
+role: Flutter and Full-Stack Developer
+currently: Genuine
+freelance: since Oct. 2023 (AppFlavors), small missions and small projects only
 experience: 5 years of software in production, 4 of Flutter
-location: Paris, France (CET), remote or hybrid
+location: Paris, France (CET)
 education: Epitech Paris, Expert in Information Technology (Master's level), 2018 to 2023
 languages: French (native), English (fluent)
-availability: now
 ```
 
-- Currently building: Klarvon, a strategic intelligence SaaS in Next.js with Claude agents and Stripe subscriptions
+- Side project: Klarvon, a strategic intelligence SaaS in Next.js with Claude agents and Stripe subscriptions
 - Daily tooling: Claude agents in the development workflow
 
 <br/>
@@ -49,67 +52,15 @@ availability: now
 
 <br/>
 
-## Tech stack
-
-<div align="center">
-
-**Mobile and front-end**
-
-<a href="https://flutter.dev"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" /></a>
-<a href="https://dart.dev"><img src="https://skillicons.dev/icons?i=dart&theme=dark" alt="Dart" /></a>
-<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" /></a>
-<a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js" /></a>
-<a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue&theme=dark" alt="Vue.js" /></a>
-<a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></a>
-<a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" /></a>
-
-Video capture and editing, compression and streaming, WebRTC, WebSocket, real-time chat, push notifications, deep linking
-
-**Back-end and data**
-
-<a href="https://nestjs.com"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" alt="NestJS" /></a>
-<a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
-<a href="https://www.prisma.io"><img src="https://skillicons.dev/icons?i=prisma&theme=dark" alt="Prisma" /></a>
-<a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" /></a>
-<a href="https://redis.io"><img src="https://skillicons.dev/icons?i=redis&theme=dark" alt="Redis" /></a>
-<a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /></a>
-<a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" /></a>
-<a href="https://symfony.com"><img src="https://skillicons.dev/icons?i=symfony&theme=dark" alt="Symfony" /></a>
-<a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" /></a>
-<a href="https://go.dev"><img src="https://skillicons.dev/icons?i=go&theme=dark" alt="Go" /></a>
-<a href="https://dotnet.microsoft.com"><img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" /></a>
-<a href="https://dotnet.microsoft.com"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" alt="ASP.NET" /></a>
-
-**Services, security and DevOps**
-
-<a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" /></a>
-<a href="https://firebase.google.com"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" /></a>
-<a href="https://www.twilio.com"><img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" /></a>
-<a href="https://aws.amazon.com/s3/"><img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS S3" /></a>
-<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /></a>
-<a href="https://www.ansible.com"><img src="https://skillicons.dev/icons?i=ansible&theme=dark" alt="Ansible" /></a>
-<a href="https://www.ovhcloud.com"><img src="https://img.shields.io/badge/OVHcloud-123F6D?style=for-the-badge&logo=ovh&logoColor=white" alt="OVHcloud" /></a>
-<a href="https://nginx.org"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" alt="Nginx" /></a>
-<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" alt="GitHub Actions" /></a>
-<a href="https://about.gitlab.com"><img src="https://skillicons.dev/icons?i=gitlab&theme=dark" alt="GitLab CI" /></a>
-<a href="https://sentry.io"><img src="https://skillicons.dev/icons?i=sentry&theme=dark" alt="Sentry" /></a>
-<a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /></a>
-
-JWT, OAuth2, SAML and LDAP SSO, two-factor authentication, roles and permissions, GDPR data purging, automated tests, Scrum
-
-**AI**
-
-<a href="https://www.anthropic.com"><img src="https://img.shields.io/badge/Claude_agents-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude agents" /></a>
-
-</div>
-
-<br/>
-
-<img src="./assets/gradient-line.svg" width="100%" alt="">
-
-<br/>
-
 ## Experience
+
+### Now: Genuine
+
+**Live commerce on TikTok Shop, studios in Paris and Cologne.**
+
+In-house tools for the live studios: the prompter the hosts read on air and its control room in the browser, linked to OBS, the Stream Deck and TikTok.
+
+### Before
 
 > Client work: the source stays private under NDA. Here is what I built, in the order of my CV.
 
@@ -279,6 +230,66 @@ Promo GDP: national platform assigning police cadets, mass imports, role-based a
 
 <br/>
 
+## Tech stack
+
+<div align="center">
+
+**Mobile and front-end**
+
+<a href="https://flutter.dev"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" /></a>
+<a href="https://dart.dev"><img src="https://skillicons.dev/icons?i=dart&theme=dark" alt="Dart" /></a>
+<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" /></a>
+<a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js" /></a>
+<a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue&theme=dark" alt="Vue.js" /></a>
+<a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></a>
+<a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" /></a>
+
+Video capture and editing, compression and streaming, WebRTC, WebSocket, real-time chat, push notifications, deep linking
+
+**Back-end and data**
+
+<a href="https://nestjs.com"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" alt="NestJS" /></a>
+<a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></a>
+<a href="https://www.prisma.io"><img src="https://skillicons.dev/icons?i=prisma&theme=dark" alt="Prisma" /></a>
+<a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" /></a>
+<a href="https://redis.io"><img src="https://skillicons.dev/icons?i=redis&theme=dark" alt="Redis" /></a>
+<a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /></a>
+<a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" /></a>
+<a href="https://symfony.com"><img src="https://skillicons.dev/icons?i=symfony&theme=dark" alt="Symfony" /></a>
+<a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" /></a>
+<a href="https://go.dev"><img src="https://skillicons.dev/icons?i=go&theme=dark" alt="Go" /></a>
+<a href="https://dotnet.microsoft.com"><img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" /></a>
+<a href="https://dotnet.microsoft.com"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" alt="ASP.NET" /></a>
+
+**Services, security and DevOps**
+
+<a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" /></a>
+<a href="https://firebase.google.com"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" /></a>
+<a href="https://www.twilio.com"><img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" /></a>
+<a href="https://aws.amazon.com/s3/"><img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS S3" /></a>
+<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /></a>
+<a href="https://www.ansible.com"><img src="https://skillicons.dev/icons?i=ansible&theme=dark" alt="Ansible" /></a>
+<a href="https://www.ovhcloud.com"><img src="https://img.shields.io/badge/OVHcloud-123F6D?style=for-the-badge&logo=ovh&logoColor=white" alt="OVHcloud" /></a>
+<a href="https://nginx.org"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" alt="Nginx" /></a>
+<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" alt="GitHub Actions" /></a>
+<a href="https://about.gitlab.com"><img src="https://skillicons.dev/icons?i=gitlab&theme=dark" alt="GitLab CI" /></a>
+<a href="https://sentry.io"><img src="https://skillicons.dev/icons?i=sentry&theme=dark" alt="Sentry" /></a>
+<a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /></a>
+
+JWT, OAuth2, SAML and LDAP SSO, two-factor authentication, roles and permissions, GDPR data purging, automated tests, Scrum
+
+**AI**
+
+<a href="https://www.anthropic.com"><img src="https://img.shields.io/badge/Claude_agents-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude agents" /></a>
+
+</div>
+
+<br/>
+
+<img src="./assets/gradient-line.svg" width="100%" alt="">
+
+<br/>
+
 ## Education
 
 **Epitech Paris, 2018 to 2023.** Expert in Information Technology (Master's level). MSc track in Go, TypeScript, Kotlin, Flutter and React, cybersecurity specialisation in the final year: penetration testing, applied cryptography, DevSecOps, ISO 27005 risk mapping, DORA and NIS 2 compliance, GDPR.
@@ -293,10 +304,10 @@ Promo GDP: national platform assigning police cadets, mass imports, role-based a
 
 <div align="center">
 
-**A mobile app to build, an API to hold, or a product someone else left unfinished?**
+**Working at Genuine at the moment. For a small freelance mission or a small project, write to me.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/polta/)
-[![Email](https://img.shields.io/badge/apoltavtseef%40gmail.com-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:apoltavtseef@gmail.com?subject=Project%20inquiry)
+[![Email](https://img.shields.io/badge/apoltavtseef%40gmail.com-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:apoltavtseef@gmail.com)
 
 <br/>
 
