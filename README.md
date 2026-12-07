@@ -43,6 +43,7 @@ education: Epitech Paris, Expert in Information Technology (Master's level), 201
 languages: French (native), English (fluent)
 ```
 
+- On the side: [Nolitana](https://nolitana.com), websites for local businesses on subscription
 - Side project: Klarvon, a strategic intelligence SaaS in Next.js with Claude agents and Stripe subscriptions
 - Daily tooling: Claude agents in the development workflow
 
@@ -59,6 +60,12 @@ languages: French (native), English (fluent)
 **Live commerce on TikTok Shop, studios in Paris and Cologne. Since 2026**
 
 In-house tools for the live studios: the prompter the hosts read on air and its control room in the browser, linked to OBS, the Stream Deck and TikTok.
+
+### On the side: Nolitana
+
+**Websites for local businesses, on subscription. [nolitana.com](https://nolitana.com)**
+
+My own service: I design each site and stay the single contact. A site written for the business, delivered in 15 working days once the texts and photos are in, hosted in France and kept up to date for the length of the subscription, with a management space where the owner changes prices, opening hours and texts alone. Live for a Pilates studio (schedule, online booking, member accounts), a sports club and an art director. Also mobile apps and automations. The site is available in seven languages.
 
 ### Client work
 
