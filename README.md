@@ -60,7 +60,7 @@ languages: French (native), English (fluent)
 
 **Freelance with Genuine, live commerce on TikTok Shop, Paris and Cologne. Since Oct. 2026**
 
-I also produce live shows there. When the control room is missing a tool, I build it. The two products below are my own, and the source stays private.
+I also produce live shows there. When the control room is missing a tool, I build it. I created the two products below on my own side, and the source stays private.
 
 <table>
 <tr>
