@@ -38,7 +38,7 @@ name: Amaury Poltavtseef
 role: Flutter and Full-Stack Developer
 currently: freelancing with Genuine, since Oct. 2026
 freelance: since Oct. 2023 (AppFlavors), small missions and small projects only
-experience: 5 years of software in production, 4 of Flutter
+experience: 5 years of software in production, nearly 4 of Flutter
 location: Paris, France (CET)
 education: Epitech Paris, Expert in Information Technology (Master's level), 2018 to 2023
 languages: French (native), English (fluent)
@@ -263,7 +263,7 @@ Promo GDP: national platform assigning police cadets, mass imports, role-based a
 |---------|-------------|
 | **&Friends** | Social events app, technical co-founder, Jan. 2025 to Oct. 2025. Events, real-time chat, stories, interactive map; NestJS API. Three co-founders, one developer, phone-number onboarding, calendar, contacts and camera integrations. `Flutter` `NestJS` |
 | **Client sites** | AppFlavors, since Oct. 2023. Pilates studio (full Next.js site, admin panel, scheduling and bookings, SEO, Playwright tests), sports association, restaurants. `Next.js` `React` `NestJS` |
-| **Banque de France** | Internship, July 2019 to Jan. 2020. HR management in ASP.NET MVC and C#, agile tracking tool, server-side DataTables, Ajax updates, automated reporting. `ASP.NET` `C#` |
+| **Banque de France** | Software developer, July 2019 to Jan. 2020. HR management in ASP.NET MVC and C#, agile tracking tool, server-side DataTables, Ajax updates, automated reporting. `ASP.NET` `C#` |
 | **ShipKit** | Personal project. In-house Flutter and NestJS SDK to start an app: authentication, navigation, API. `Flutter` `NestJS` |
 | **Epitech projects** | Epicture, Cash Manager (NFC and QR code payments), PictsManager, Smart Trash (MQTT and Bluetooth). `Flutter` |
 
