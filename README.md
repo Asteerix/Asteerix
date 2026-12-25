@@ -6,9 +6,9 @@
 
 <div align="center">
 
-[![Mobile apps end to end, Dart, TypeScript, NestJS, Next.js, currently at Genuine](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=520&height=45&lines=Mobile+apps%2C+end+to+end;Dart+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+Next.js;Currently+at+Genuine%2C+Paris)](https://www.linkedin.com/in/polta/)
+[![Mobile apps end to end, Dart, TypeScript, NestJS, Next.js, Go, building tools for live studios](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&repeat=true&width=520&height=45&lines=Mobile+apps%2C+end+to+end;Dart+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+Go;Software+for+live+studios)](https://www.linkedin.com/in/polta/)
 
-[![Currently at Genuine](https://img.shields.io/badge/Currently_at-Genuine-6C63FF?style=for-the-badge)](#about-me)
+[![Freelancing with Genuine](https://img.shields.io/badge/Freelancing_with-Genuine-6C63FF?style=for-the-badge)](#now-software-for-live-studios)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/polta/)
 
 [About](#about-me) · [Experience](#experience) · [Stack](#tech-stack) · [Education](#education) · [Contact](#contact)
@@ -25,17 +25,18 @@
 
 Flutter and full-stack developer. I take a mobile product from the first screen to the stores, with its API and its infrastructure.
 
-**Now:** working at Genuine. Open to small freelance missions and small projects only.
+**Now:** freelancing with Genuine, a TikTok Shop agency, in its Paris studios. Two products I created, Prompteur and Live Planner, are used in the Paris and Cologne studios. Open to small freelance missions and small projects only.
 
 - **Mobile apps, end to end.** iOS and Android from one Flutter codebase, two apps live on the stores, NestJS on PostgreSQL behind, Docker and Ansible underneath.
-- **Video and real time.** In-app capture and editing with a video compression and streaming pipeline (Thot), screens driven over WebSocket and WebRTC (TV Media Show), real-time chat and messaging (2gather, Genie).
+- **Live and real time.** A teleprompter and control room linked to OBS and the Stream Deck, used on air in the Paris and Cologne studios (Prompteur), and the schedule behind the shows (Live Planner).
+- **Video.** In-app capture and editing with a video compression and streaming pipeline (Thot), screens driven over WebSocket and WebRTC (TV Media Show), real-time chat and messaging (2gather, Genie).
 - **Rescues.** Sinao, a Flutter invoicing app poorly delivered by someone else: architecture overhaul, critical bug fixes, then both stores. 2gather, a social events platform rebuilt from scratch after an agency's failed attempt, with a load test validated by an external audit at 25,000 active users.
 - **Demanding environments.** Paris Police Prefecture, Banque de France, sensitive data and GDPR.
 
 ```yaml
 name: Amaury Poltavtseef
 role: Flutter and Full-Stack Developer
-currently: Genuine, since 2026
+currently: freelancing with Genuine, since Oct. 2026
 freelance: since Oct. 2023 (AppFlavors), small missions and small projects only
 experience: 5 years of software in production, 4 of Flutter
 location: Paris, France (CET)
@@ -55,11 +56,48 @@ languages: French (native), English (fluent)
 
 ## Experience
 
-### Now: Genuine
+### Now: software for live studios
 
-**Live commerce on TikTok Shop, studios in Paris and Cologne. Since 2026**
+**Freelance with Genuine, live commerce on TikTok Shop, Paris and Cologne. Since Oct. 2026**
 
-In-house tools for the live studios: the prompter the hosts read on air and its control room in the browser, linked to OBS, the Stream Deck and TikTok.
+I also produce live shows there. When the control room is missing a tool, I build it. I created the two products below on my own side, and the source stays private.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Prompteur</h3>
+
+**Teleprompter and live control room**
+
+<p>
+  <a href="https://go.dev"><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/></a>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/></a>
+  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/></a>
+  <a href="https://obsproject.com"><img src="https://img.shields.io/badge/OBS-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS"/></a>
+</p>
+
+Started for fun, to help hosts and streamers speak live without searching for their words. A Go portal, a Python engine for each studio, and a Go program on the studio Macs that drives OBS over WebSocket. Stream Deck plugin, Chrome extension for the products of the TikTok live, shows prepared from the schedule, MCP server to write a show with an AI agent. iOS and Android remote in Flutter (Riverpod, Freezed), in testing.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Live Planner</h3>
+
+**Scheduling for lives, studios and hosts**
+
+<p>
+  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/></a>
+  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/></a>
+  <a href="https://www.sqlite.org"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/></a>
+  <a href="https://vitest.dev"><img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/></a>
+</p>
+
+Who hosts which live, for which brand, in which studio and when, with bookings, hours and results. Next.js, React and SQLite, synced with the Lark API. Role-based access, live updates, MCP server, unit and end-to-end tests with Vitest and Playwright. The Paris and Cologne teams work on it.
+
+</td>
+</tr>
+</table>
 
 ### Nolitana
 
@@ -157,7 +195,7 @@ Architecture overhaul and critical bug fixes on a poorly delivered Flutter app. 
   <a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/></a>
 </p>
 
-Strategic intelligence SaaS in Next.js, Claude agents, Stripe subscriptions. Built alone, under my own company.
+Strategic intelligence SaaS in Next.js, Claude agents, Stripe subscriptions. Built alone, under my own company: [klarvon.com](https://klarvon.com).
 
 </td>
 <td width="50%" valign="top">
@@ -265,6 +303,8 @@ Video capture and editing, compression and streaming, WebRTC, WebSocket, real-ti
 <a href="https://symfony.com"><img src="https://skillicons.dev/icons?i=symfony&theme=dark" alt="Symfony" /></a>
 <a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" /></a>
 <a href="https://go.dev"><img src="https://skillicons.dev/icons?i=go&theme=dark" alt="Go" /></a>
+<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" /></a>
+<a href="https://www.sqlite.org"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" /></a>
 <a href="https://dotnet.microsoft.com"><img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" /></a>
 <a href="https://dotnet.microsoft.com"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" alt="ASP.NET" /></a>
 
@@ -311,7 +351,7 @@ JWT, OAuth2, SAML and LDAP SSO, two-factor authentication, roles and permissions
 
 <div align="center">
 
-**Working at Genuine at the moment. For a small freelance mission or a small project, write to me.**
+**Freelancing with Genuine at the moment. For a small freelance mission or a small project, write to me.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/polta/)
 [![Email](https://img.shields.io/badge/apoltavtseef%40gmail.com-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:apoltavtseef@gmail.com)
