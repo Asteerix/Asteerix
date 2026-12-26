@@ -29,7 +29,7 @@ Flutter and full-stack developer. I take a mobile product from the first screen 
 
 - **Mobile apps, end to end.** iOS and Android from one Flutter codebase, two apps live on the stores, NestJS on PostgreSQL behind, Docker and Ansible underneath.
 - **Live and real time.** A teleprompter and control room linked to OBS and the Stream Deck, used on air in the Paris and Cologne studios (Prompteur), and the schedule behind the shows (Live Planner).
-- **Video.** In-app capture and editing with a video compression and streaming pipeline (Thot), screens driven over WebSocket and WebRTC (TV Media Show), real-time chat and messaging (2gather, Genie).
+- **Video.** In-app capture and editing with a video compression and streaming pipeline (Thot), remote screens driven over WebSocket with a WebRTC preview (TV Media Show), real-time chat and messaging (2gather, Genie).
 - **Rescues.** Sinao, a Flutter invoicing app poorly delivered by someone else: architecture overhaul, critical bug fixes, then both stores. 2gather, a social events platform rebuilt from scratch after an agency's failed attempt, with a load test validated by an external audit at 25,000 active users.
 - **Demanding environments.** Paris Police Prefecture, Banque de France, sensitive data and GDPR.
 
@@ -38,13 +38,14 @@ name: Amaury Poltavtseef
 role: Flutter and Full-Stack Developer
 currently: freelancing with Genuine, since Oct. 2026
 freelance: since Oct. 2023 (AppFlavors), small missions and small projects only
+own service: Nolitana, websites for local businesses, since Sept. 2026
 experience: 5 years of software in production, nearly 4 of Flutter
 location: Paris, France (CET)
 education: Epitech Paris, Expert in Information Technology (Master's level), 2018 to 2023
-languages: French (native), English (fluent)
+languages: French (native), English (fluent), German (limited working proficiency)
 ```
 
-- Until Oct. 2026: [Nolitana](https://nolitana.com), websites for local businesses on subscription, still online
+- My own service: [Nolitana](https://nolitana.com), websites, apps and automations for local businesses, since Sept. 2026
 - Side project: Klarvon, a strategic intelligence SaaS in Next.js with Claude agents and Stripe subscriptions
 - Daily tooling: Claude agents in the development workflow
 
@@ -101,13 +102,15 @@ Who hosts which live, for which brand, in which studio and when, with bookings, 
 
 ### Nolitana
 
-**Websites for local businesses, on subscription. Until Oct. 2026, still online: [nolitana.com](https://nolitana.com)**
+**Websites, apps and automations for local businesses. Since Sept. 2026: [nolitana.com](https://nolitana.com)**
 
-My own service. I designed each site and was the single contact: a site written for the business, delivered in 15 working days once the texts and photos were in, hosted in France and kept up to date for the length of the subscription, with a management space where the owner changes prices, opening hours and texts alone. Built for a Pilates studio (schedule, online booking, member accounts), a sports club and an art director, all three still online. The offer also covered mobile apps and automations, and the site is available in seven languages.
+My own service, and I am the single contact. Each site is written for the business, delivered in 15 working days once the texts and photos are in, hosted in France and kept up to date for the length of the subscription. The owner changes prices, opening hours and texts alone, from a management space. Flutter apps and automations are on quote.
+
+Online today: [Loire Pilates](https://loire-pilates.fr) (schedule, online booking, member accounts), [Brain Fitness](https://brain-fitness.fr), a sports club, and [Manon Lépine](https://manonlepine.com), an art director's portfolio. Behind them, I built the site in seven languages, the client space, the management console and the server. `Next.js` `React` `TypeScript` `Prisma` `PostgreSQL` `Stripe` `Docker` `Caddy`
 
 ### Client work
 
-> The source stays private under NDA. Here is what I built, in the order of my CV.
+> The source stays private under NDA. Here is what I built, most recent first.
 
 <table>
 <tr>
@@ -125,7 +128,7 @@ My own service. I designed each site and was the single contact: a site written 
   <a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/></a>
 </p>
 
-Complete rebuild after an agency's failed attempt. Multilingual Flutter app: real-time chat, Stripe Connect ticketing, OCR identity checks. NestJS API on PostgreSQL, recommendation engine, BullMQ, Redis cache, React back office. Docker and Ansible infrastructure on a VPS, load test validated by an external audit at 25,000 active users. One iOS and Android codebase, live on the App Store.
+Complete rebuild after an agency's failed attempt. Multilingual Flutter app: real-time chat, Stripe Connect ticketing, OCR identity checks. NestJS API on PostgreSQL, recommendation engine, BullMQ, Redis cache, React back office. Docker and Ansible infrastructure on a VPS, load test validated by an external audit at 25,000 active users. One iOS and Android codebase, live on the App Store and Google Play.
 
 </td>
 <td width="50%" valign="top">
@@ -150,74 +153,6 @@ Flutter app for video, audio and short-form publishing, with built-in capture an
 <tr>
 <td width="50%" valign="top">
 
-<h3>Genie</h3>
-
-**Collaborative gifting app, Paris, hybrid. Jan. 2024 to Aug. 2025**
-
-<p>
-  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/></a>
-  <a href="https://nestjs.com"><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/></a>
-  <a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/></a>
-  <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/></a>
-  <a href="https://www.twilio.com"><img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio"/></a>
-</p>
-
-Flutter app: avatar engine, shared wishlists, group funding pools, real-time messaging. Stripe payments and in-app purchases, Google, Apple and Facebook sign-in, TOTP two-factor authentication, supervised child accounts. NestJS API, Firebase Analytics, Crashlytics, Sentry, deep linking, APNs push notifications, SendGrid emails, Twilio SMS, JWT, rate limiting, CSRF protection. Sole developer, delivered to the client.
-
-</td>
-<td width="50%" valign="top">
-
-<h3>Sinao</h3>
-
-**Invoicing app rescue, remote. Apr. 2023 to Dec. 2023**
-
-<p>
-  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/></a>
-  <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/></a>
-</p>
-
-Architecture overhaul and critical bug fixes on a poorly delivered Flutter app. Invoicing, OCR receipt capture, bank feed, multi-company. Sole mobile developer, iOS and Android from one codebase, performance gains. Published on both stores.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>Klarvon</h3>
-
-**Strategic intelligence SaaS, AppFlavors, 2026**
-
-<p>
-  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/></a>
-  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/></a>
-  <a href="https://www.anthropic.com"><img src="https://img.shields.io/badge/Claude_agents-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Claude agents"/></a>
-  <a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/></a>
-</p>
-
-Strategic intelligence SaaS in Next.js, Claude agents, Stripe subscriptions. Built alone, under my own company: [klarvon.com](https://klarvon.com).
-
-</td>
-<td width="50%" valign="top">
-
-<h3>TV Media Show</h3>
-
-**Digital signage SaaS, AppFlavors, 2025**
-
-<p>
-  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/></a>
-  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/></a>
-  <a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/></a>
-</p>
-
-Digital signage SaaS: Node.js and React, screens updated over WebSocket, WebRTC, Stripe billing.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
 <h3>Genius</h3>
 
 **Decentralised crypto exchange, New York, remote. Oct. 2025 to Nov. 2025**
@@ -234,6 +169,40 @@ Front-end reinforcement: real-time trading charts, advanced data tables, TypeScr
 </td>
 <td width="50%" valign="top">
 
+<h3>Genie</h3>
+
+**Collaborative gifting app, Paris, hybrid. Jan. 2024 to Aug. 2025**
+
+<p>
+  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/></a>
+  <a href="https://nestjs.com"><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/></a>
+  <a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/></a>
+  <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/></a>
+  <a href="https://www.twilio.com"><img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio"/></a>
+</p>
+
+Flutter app: avatar engine, shared wishlists, group funding pools, real-time messaging. Stripe payments and in-app purchases, Google, Apple and Facebook sign-in, TOTP two-factor authentication, supervised child accounts. NestJS API, Firebase Analytics, Crashlytics, Sentry, deep linking, APNs push notifications, SendGrid emails, Twilio SMS, JWT, rate limiting, CSRF protection. Sole developer, delivered to the client.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>Sinao</h3>
+
+**Invoicing app rescue, remote. Apr. 2023 to Dec. 2023**
+
+<p>
+  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/></a>
+  <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/></a>
+</p>
+
+Architecture overhaul and critical bug fixes on a poorly delivered Flutter app. Invoicing, OCR receipt capture, bank feed, multi-company. Sole mobile developer, iOS and Android from one codebase, performance gains. Published on both stores.
+
+</td>
+<td width="50%" valign="top">
+
 <h3>Paris Police Prefecture</h3>
 
 **Full-stack developer, Symfony and Vue.js, on site. Jan. 2021 to Sept. 2023**
@@ -246,7 +215,45 @@ Front-end reinforcement: real-time trading charts, advanced data tables, TypeScr
   <a href="https://www.ansible.com"><img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible"/></a>
 </p>
 
-Promo GDP: national platform assigning police cadets, mass imports, role-based access. GETA: aerial permits, multi-level validation, audit log, processing time cut to a third. Docker and Ansible CI/CD pipeline, SAML and LDAP SSO, shared modules for logging and GDPR purging. Three strategic applications in production, sensitive data, two years and nine months on site.
+Promo GDP: national platform assigning police cadets, mass imports, role-based access. GETA: aerial permits, multi-level validation, audit log, processing time cut to a third. END: road works tracking, built on the GETA foundation. Docker and Ansible CI/CD pipeline, SAML and LDAP SSO, shared modules for logging and GDPR purging. Three strategic applications in production, sensitive data, two years and nine months on site.
+
+</td>
+</tr>
+</table>
+
+### My own products
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Klarvon</h3>
+
+**Strategic intelligence SaaS, AppFlavors, 2026**
+
+<p>
+  <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/></a>
+  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/></a>
+  <a href="https://www.anthropic.com"><img src="https://img.shields.io/badge/Claude_agents-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Claude agents"/></a>
+  <a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/></a>
+</p>
+
+An adaptive questionnaire, then an interactive report: market, competition, strengths and weaknesses, recommendations. Three Claude agents orchestrated with BullMQ, Prisma and PostgreSQL, Stripe payments per report or by subscription, French and English. Built alone.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>TV Media Show</h3>
+
+**Digital signage SaaS, AppFlavors, 2025**
+
+<p>
+  <a href="https://nestjs.com"><img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/></a>
+  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/></a>
+  <a href="https://stripe.com"><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/></a>
+</p>
+
+Clients register their screens, upload images and videos, build playlists and schedule them by screen or group. Real-time remote control over Socket.IO, WebRTC preview, Stripe subscriptions with quotas. Back end moved from Express to NestJS in 2026, on PostgreSQL and Redis.
 
 </td>
 </tr>
@@ -262,7 +269,7 @@ Promo GDP: national platform assigning police cadets, mass imports, role-based a
 | Project | What I built |
 |---------|-------------|
 | **&Friends** | Social events app, technical co-founder, Jan. 2025 to Oct. 2025. Events, real-time chat, stories, interactive map; NestJS API. Three co-founders, one developer, phone-number onboarding, calendar, contacts and camera integrations. `Flutter` `NestJS` |
-| **Client sites** | AppFlavors, since Oct. 2023. Pilates studio (full Next.js site, admin panel, scheduling and bookings, SEO, Playwright tests), sports association, restaurants. `Next.js` `React` `NestJS` |
+| **Client sites** | AppFlavors, since Oct. 2023. Sports association (React site, NestJS back end, content management), charity platform (React and Express, employee and case management), karaoke bar, film portfolio, restaurants. `React` `NestJS` `Next.js` |
 | **Banque de France** | Software developer, July 2019 to Jan. 2020. HR management in ASP.NET MVC and C#, agile tracking tool, server-side DataTables, Ajax updates, automated reporting. `ASP.NET` `C#` |
 | **ShipKit** | Personal project. In-house Flutter and NestJS SDK to start an app: authentication, navigation, API. `Flutter` `NestJS` |
 | **Epitech projects** | Epicture, Cash Manager (NFC and QR code payments), PictsManager, Smart Trash (MQTT and Bluetooth). `Flutter` |
