@@ -37,11 +37,11 @@ Flutter and full-stack developer. I take a mobile product from the first screen 
 name: Amaury Poltavtseef
 role: Flutter and Full-Stack Developer
 currently: freelancing with Genuine, since Oct. 2026
-freelance: since Oct. 2023 (AppFlavors), small missions and small projects only
+freelance: since 2023, as AppFlavors since Oct. 2023, small missions and small projects only
 own service: Nolitana, websites for local businesses, since Sept. 2026
 experience: 5 years of software in production, nearly 4 of Flutter
 location: Paris, France (CET)
-education: Epitech Paris, Expert in Information Technology (Master's level), 2018 to 2023
+education: Epitech Paris, Systems and Network Engineering Architect (Master's level), 2018 to 2023
 languages: French (native), English (fluent), German (limited working proficiency)
 ```
 
@@ -346,7 +346,7 @@ JWT, OAuth2, SAML and LDAP SSO, two-factor authentication, roles and permissions
 
 ## Education
 
-**Epitech Paris, 2018 to 2023.** Expert in Information Technology (Master's level). MSc track in Go, TypeScript, Kotlin, Flutter and React, cybersecurity specialisation in the final year: penetration testing, applied cryptography, DevSecOps, ISO 27005 risk mapping, DORA and NIS 2 compliance, GDPR.
+**Epitech Paris, 2018 to 2023.** Systems and Network Engineering Architect (Master's level). MSc track in Go, TypeScript, Kotlin, Flutter and React, cybersecurity specialisation in the final year: penetration testing, applied cryptography, DevSecOps, ISO 27005 risk mapping, DORA and NIS 2 compliance, GDPR.
 
 <br/>
 
@@ -361,7 +361,7 @@ JWT, OAuth2, SAML and LDAP SSO, two-factor authentication, roles and permissions
 **Freelancing with Genuine at the moment. For a small freelance mission or a small project, write to me.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/polta/)
-[![Email](https://img.shields.io/badge/apoltavtseef%40gmail.com-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:apoltavtseef@gmail.com)
+[![Email](https://img.shields.io/badge/poltavtseefamaury%40gmail.com-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:poltavtseefamaury@gmail.com)
 
 <br/>
 
